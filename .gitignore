@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+
+# Redaktorių ir įrankių nustatymai
+.idea/
+.claude/
+
+# Notebook'o sukuriami duomenys
+duomenys.csv
+
+# Sena Excel atsarginė kopija (naudojamas pataisytas failas)
+data/manual_sentiment_annotation_excel_backup.csv

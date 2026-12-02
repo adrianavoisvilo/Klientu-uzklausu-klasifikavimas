@@ -1,0 +1,51 @@
+﻿ticket_id;text;human_sentiment
+train_256;my neighbor got my package again, this happens way too often with this address;negative
+train_352;still no batch editing?? selecting items one at a time is honestly making me consider switching to something else;negative
+train_298;been asking for two-factor login for MONTHS now and nothing — this is a security nightmare, if I get hacked bc of this I'm done with yall;negative
+train_581;my refund still hasn't shown up after 8 days and i'm about to just do a chargeback if nobody responds today;negative
+train_1287;got a new email address and want to update it on here, the instructions in the help center seem outdated;negative
+train_1281;finally got back into my account after like 3 days, thanks for the quick help!! 🙌;positive
+train_420;been a paying customer for 2 years and still no multi-account support... starting to wonder why i bother;neutral
+test_283;the face ID login stopped working and the password option isn't sending reset emails either;negative
+train_65;hey do you guys still do free shipping on orders over $50 or did that change?;neutral
+validation_213;the app crashing on startup was so annoying but it's been flawless lately, y'all really came thru 💪;positive
+train_56;random q but do you have a physical store in austin or only online;neutral
+test_195;hey @support just wanted to say the new update actually fixed the constant crashing i was dealing with — app runs SO much smoother now, tysm!! 🙌;positive
+train_1117;getting duplicate notifications for every single action, kinda annoying when it happens constantly throughout the day;negative
+train_582;i have two charges on my statement from you guys dated the same day, is one of them a duplicate?;neutral
+train_1231;not urgent at all but just appreciate that the account stuff is way more user friendly now, big improvement!!;positive
+train_316;would really need an offline mode added — my whole workflow dies every time the internet cuts out and i'm about to switch to a competitor;negative
+train_744;UPDATE: they fixed it!! was so stressed about that charge hitting right before my car payment, you guys came thru 🙌;positive
+train_128;my whole team is locked out of our account and we have a client presentation in 2 hours?? why is there NO phone number to call, this is insane @support;negative
+validation_44;ur brand keeps getting recommended to me and every time i check the reviews its like... yikes;negative
+validation_114;i DESPERATELY need the ability to pin important messages to the top of a channel, everything gets buried instantly, my team is completely disorganized bc of this;negative
+validation_280;y'all really said let me make the login page break and not tell anyone huh;negative
+train_923;logged in this morning and half my saved items are just gone, no error no nothing, they just vanished;negative
+train_479;would really like a way to lock certain fields so clients can't edit them — is that possible or coming soon?;neutral
+test_261;can't get past the verification step, my number changed and the old one doesn't work — need a workaround fast;negative
+train_593;literally just noticed an extra $49.99 charge i never authorized?? what is going on with my account;negative
+train_99;ok crisis averted thanks to u guys, i was full on panicking 5 mins ago and now im good, appreciate it sm;positive
+train_416;no webhook support means our entire automation stack is broken. please tell me this is on the roadmap bc we're desperate here;negative
+train_962;my saved filters keep disappearing after i log out, kinda annoying to redo every time;negative
+train_307;@support I NEED bulk export yesterday, my whole team is blocked and we're losing client deadlines pls fix this asap;negative
+train_29;your store playlist was SO loud last time i visited like i couldn't even think straight, fix that pls;negative
+train_599;got charged for a full month even though i signed up halfway through, is partial billing not a thing?;neutral
+validation_277;the login page keeps throwing a 'session timeout' error before I even finish typing, happens every single time;negative
+train_570;heads up theres a weird line item on my bill this month!! not a big deal just wanted to flag it, ur team always handles this stuff great;neutral
+train_905;OMG thank you SO MUCH for fixing the login error so fast, I was literally locked out and panicking but your team got me back in within minutes 🙏;positive
+validation_27;i cant believe how fast u responded, was genuinely freaking out and now everything is fine ty ty ty;positive
+train_1258;whoever helped me change my login email today deserves a raise, that was so smooth and easy, thank u!!;positive
+train_845;getting 'connection timeout' on every single request for the past hour, is your server having issues;negative
+train_1288;my account got deactivated out of nowhere and i have client funds sitting in there, what's the process to fix this;negative
+train_808;why does my invoice show a different amount than what i was quoted? need this clarified and corrected today;negative
+validation_167;my refund from like 2 weeks ago still hasn't shown up, just checking if there's a delay or something i should know about;neutral
+train_124;I have been on hold for 47 MINUTES. forty. seven. minutes. i am losing my MIND rn;negative
+validation_208;ur maps feature hasnt loaded properly for me in weeks, just shows a grey blob where my city should be;negative
+train_527;you've really been listening to feedback lately which I appreciate!! would be so great to get an undo button tho, missing that feature daily;neutral
+train_984;anyone else's feed not refreshing unless you fully close and reopen the app?;negative
+validation_6;i was lowkey stressed about where my package was but one DM to u guys and boom — sorted. love to see it;positive
+train_251;nobody told me my package was gonna need a signature?? i was at work all day, thanks for the heads up 🙄;negative
+validation_28;ordered something time-sensitive for an event this saturday and tracking hasn't updated in 3 days — is it lost;neutral
+train_887;two factor auth is completely broken, codes arent coming thru and i cant get into my account — this is a SECURITY issue pls respond;negative
+train_70;btw the FAQ on your site could really use an update, some of the info seems outdated;negative
+train_482;happy customer here!! just wanted to suggest adding a 'recently viewed' section, would help me navigate so much faster every day 😄;positive

@@ -1,0 +1,19 @@
+{
+    "category": {
+        "vektorizavimas": "TF-IDF",
+        "modelis": "Logistic Regression",
+        "accuracy": 0.857,
+        "precision_weighted": 0.859,
+        "recall_weighted": 0.857,
+        "f1_weighted": 0.858
+    },
+    "urgency": {
+        "vektorizavimas": "TF-IDF",
+        "modelis": "Logistic Regression",
+        "accuracy": 0.663,
+        "precision_weighted": 0.653,
+        "recall_weighted": 0.663,
+        "f1_weighted": 0.656
+    },
+    "sentimentu_metodas": "TextBlob"
+}
